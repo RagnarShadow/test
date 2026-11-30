@@ -27,12 +27,12 @@
 	"CreatureMerchant": {
 		"MarketDisabled": false,
 		"RestockOnSale": false,
-		"PriceMultiplier": 2.5,
+		"PriceMultiplier": 0.1,
 		"ItemsToSell": 10,
-		"MinPricePerItem": 100000,
+		"MinPricePerItem": 0,
 		"MaxPricePerItem": 0,
 		"ExcludedDinos": [],
-		"MinDinoLevelMulti": 0,
+		"MinDinoLevelMulti": 0.999,
 		"MaxDinoLevelMulti": 1.0
 	},
 	"SaddleMerchant": {
