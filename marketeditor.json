@@ -31,13 +31,7 @@
 		"ItemsToSell": 10,
 		"MinPricePerItem": 100000,
 		"MaxPricePerItem": 0,
-		"ExcludedDinos": [
-		"/Game/ASA/Dinos/Helicoprion/Helicoprion_Character_BP.Helicoprion_Character_BP",
-		"/Game/Genesis/Dinos/BiomeVariants/Ocean_Helicoprion/Ocean_Helicoprion_Character_BP.Ocean_Helicoprion_Character_BP",
-		"/SDinoVariants/S-Helicoprion/S-Helicoprion_Character_BP.S-Helicoprion_Character_BP",
-		"/SDinoVariants/S-Maewing/S-MilkGlider_Character_BP.S-MilkGlider_Character_BP",
-		"/SDinoVariants/S-Andrewsarchus/S-Andrewsarchus_Character_BP.S-Andrewsarchus_Character_BP"
-		],
+		"ExcludedDinos": [],
 		"MinDinoLevelMulti": 0,
 		"MaxDinoLevelMulti": 1.0
 	},
