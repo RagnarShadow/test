@@ -25,10 +25,10 @@
 		"ExcludedItems": []
     },
 	"CreatureMerchant": {
-		"MarketDisabled": true,
+		"MarketDisabled": false,
 		"RestockOnSale": false,
 		"PriceMultiplier": 2.5,
-		"ItemsToSell": 2,
+		"ItemsToSell": 10,
 		"MinPricePerItem": 100000,
 		"MaxPricePerItem": 0,
 		"ExcludedDinos": [
@@ -58,6 +58,6 @@
 		"/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_TusoSaddle.PrimalItemArmor_TusoSaddle_C"
 		]
     },
-    "GlobalTimeForScan": 90.0
+    "GlobalTimeForScan": 30.0
 	}
 }
