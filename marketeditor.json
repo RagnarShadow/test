@@ -1,0 +1,63 @@
+{
+  "Settings": {
+    "ArmorMerchant": {
+		"MarketDisabled": false,
+		"RestockOnSale": false,
+		"PriceMultiplier": 2.5,
+		"ItemsToSell": 4,
+		"MinPricePerItem": 0,
+		"MaxPricePerItem": 0,
+		"ExcludedItems": [
+		"/Game/PrimalEarth/CoreBlueprints/Items/Armor/TEK/PrimalItemArmor_TekBoots.PrimalItemArmor_TekBoots_C",
+		"/Game/PrimalEarth/CoreBlueprints/Items/Armor/TEK/PrimalItemArmor_TekShirt.PrimalItemArmor_TekShirt_C",
+		"/Game/PrimalEarth/CoreBlueprints/Items/Armor/TEK/PrimalItemArmor_TekHelmet.PrimalItemArmor_TekHelmet_C",
+		"/Game/PrimalEarth/CoreBlueprints/Items/Armor/TEK/PrimalItemArmor_TekPants.PrimalItemArmor_TekPants_C",
+		"/Game/PrimalEarth/CoreBlueprints/Items/Armor/TEK/PrimalItemArmor_TekGloves.PrimalItemArmor_TekGloves_C"
+		]
+	},
+    "WeaponMerchant": {
+		"MarketDisabled": false,
+		"RestockOnSale": false,
+		"PriceMultiplier": 2.5,
+		"ItemsToSell": 2,
+		"MinPricePerItem": 0,
+		"MaxPricePerItem": 0,
+		"ExcludedItems": []
+    },
+	"CreatureMerchant": {
+		"MarketDisabled": true,
+		"RestockOnSale": false,
+		"PriceMultiplier": 2.5,
+		"ItemsToSell": 2,
+		"MinPricePerItem": 100000,
+		"MaxPricePerItem": 0,
+		"ExcludedDinos": [
+		"/Game/ASA/Dinos/Helicoprion/Helicoprion_Character_BP.Helicoprion_Character_BP",
+		"/Game/Genesis/Dinos/BiomeVariants/Ocean_Helicoprion/Ocean_Helicoprion_Character_BP.Ocean_Helicoprion_Character_BP",
+		"/SDinoVariants/S-Helicoprion/S-Helicoprion_Character_BP.S-Helicoprion_Character_BP",
+		"/SDinoVariants/S-Maewing/S-MilkGlider_Character_BP.S-MilkGlider_Character_BP",
+		"/SDinoVariants/S-Andrewsarchus/S-Andrewsarchus_Character_BP.S-Andrewsarchus_Character_BP"
+		],
+		"MinDinoLevelMulti": 0,
+		"MaxDinoLevelMulti": 1.0
+	},
+	"SaddleMerchant": {
+		"MarketDisabled": false,
+		"RestockOnSale": false,
+		"PriceMultiplier": 3.0,
+		"ItemsToSell": 2,
+		"MinPricePerItem": 0,
+		"MaxPricePerItem": 0,
+		"ExcludedItems": [
+		"/Game/ASA/Dinos/Helicoprion/Saddle/PrimalItemArmor_Helicoprion.PrimalItemArmor_Helicoprion_C",
+		"/SDinoVariants/S-Andrewsarchus/PrimalItemArmor_S-AndrewsarchusSaddle_S.PrimalItemArmor_S-AndrewsarchusSaddle_S_C",
+		"/SDinoVariants/S-Maewing/PrimalItemArmor_S-MilkGliderSaddle.PrimalItemArmor_S-MilkGliderSaddle_C",
+		"/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_CarchaSaddle.PrimalItemArmor_CarchaSaddle_C",
+		"/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_GigantSaddle.PrimalItemArmor_GigantSaddle_C",
+		"/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_MosaSaddle.PrimalItemArmor_MosaSaddle_C",
+		"/Game/PrimalEarth/CoreBlueprints/Items/Armor/Saddles/PrimalItemArmor_TusoSaddle.PrimalItemArmor_TusoSaddle_C"
+		]
+    },
+    "GlobalTimeForScan": 90.0
+	}
+}
